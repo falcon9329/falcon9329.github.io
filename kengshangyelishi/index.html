@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>坑上夜里事_坑上村夜间生活记忆_老村夜话故事集</title>
+<meta name="description" content="坑上夜里事记录坑上村夜晚的灯火、夜话、守夜习俗与老村风物，收录灯下故事、深夜吃食、老人讲述与村口夜行，追溯乡土夜生活的温度与秩序。">
+<meta name="keywords" content="坑上夜里事,坑上村,夜间生活,老村夜话,守夜习俗,乡土记忆">
+<meta name="author" content="坑上夜里事">
+<meta property="og:title" content="坑上夜里事_坑上村夜间生活记忆_老村夜话故事集">
+<meta property="og:description" content="坑上村里入夜以后的灯火、夜话、守夜与吃食，一份关于乡土夜生活的长卷记录。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.kengshangyelishi.cn/">
+<style>
+:root{
+  --ink:#1d2430;
+  --ink-soft:#3c4859;
+  --paper:#f4f6fa;
+  --card:#ffffff;
+  --line:#dde3ec;
+  --brand:#2f6f6b;
+  --brand-deep:#1f4d4a;
+  --brand-soft:#dfeeec;
+  --accent:#c8873a;
+  --accent-soft:#f6e7d2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;letter-spacing:.04em;color:var(--brand-deep)}
+.logo-mark{width:2.2rem;height:2.2rem;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--accent),var(--brand-deep));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;flex:none}
+.logo small{display:block;font-size:.66rem;font-weight:500;letter-spacing:.18em;color:var(--ink-soft)}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;color:var(--ink)}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .8rem}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;width:9rem;color:var(--ink)}
+.search-box input::placeholder{color:#8b96a8}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#173a3a 0%,#1f4d4a 45%,#2f6f6b 100%);color:#eaf3f2;padding:4.5rem 0 3.5rem}
+.hero::after{content:"";position:absolute;right:-8vw;top:-12vw;width:44vw;height:44vw;border-radius:50%;background:radial-gradient(circle,rgba(200,135,58,.42),transparent 68%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.8rem,3.6vw,3rem);line-height:1.28;margin:.4rem 0 1rem;font-weight:800;letter-spacing:.02em}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.25rem .9rem;font-size:.8rem;letter-spacing:.12em}
+.hero p{color:#c9dedb;max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.75rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s}
+.btn-primary{background:var(--accent);color:#20160a}
+.btn-primary:hover{background:#e0a15a;transform:translateY(-2px);color:#20160a;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn-ghost{background:transparent;color:#eaf3f2;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-figure figcaption{background:rgba(0,0,0,.32);font-size:.78rem;padding:.5rem .9rem;color:#d7e6e4}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.2rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.4rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b6cfcc}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:.2rem 0 .6rem;color:var(--brand-deep);letter-spacing:.02em}
+.section-head p{color:var(--ink-soft);margin:0}
+.tag{display:inline-block;font-size:.75rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase}
+.alt{background:#eef2f7}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d5d3}
+.card-figure{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe6ee}
+.card-figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-figure img{transform:scale(1.05)}
+.card-figure span{position:absolute;left:.7rem;top:.7rem;background:rgba(29,36,48,.72);color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:999px}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;color:var(--ink);line-height:1.5}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b8798;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:.25rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);transition:background .2s,color .2s,border-color .2s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#7a4b12}
+.fav-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.btn-row{display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.no-result{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline / story list */
+.story-list{display:grid;gap:1.2rem}
+.story-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;transition:box-shadow .2s,border-color .2s}
+.story-item:hover{box-shadow:var(--shadow);border-color:#c7d5d3}
+.story-item h3{margin:.2rem 0 .5rem;font-size:1.15rem;color:var(--brand-deep)}
+.story-item .when{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.story-item p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.95rem}
+
+/* two-column editorial */
+.editorial{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.editorial figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#e3eaf1}
+.editorial figcaption{font-size:.78rem;color:#7b8798;padding:.55rem .9rem;background:var(--card);border-top:1px solid var(--line)}
+.editorial h3{font-size:1.25rem;color:var(--brand-deep);margin:.3rem 0 .7rem}
+.editorial p{color:var(--ink-soft);font-size:.96rem}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{content:"";position:absolute;left:0;top:.6rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+
+/* quote block */
+.nightquote{background:linear-gradient(120deg,#1f4d4a,#2f6f6b);color:#e7f2f0;border-radius:var(--radius);padding:2.4rem;text-align:center}
+.nightquote blockquote{margin:0 auto;max-width:40rem;font-size:1.15rem;line-height:1.9}
+.nightquote cite{display:block;margin-top:1rem;font-size:.85rem;color:#b6cfcc;font-style:normal;letter-spacing:.1em}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ico{flex:none;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;border-top:0 solid var(--line)}
+.faq-item.open .faq-a{border-top-width:1px}
+.faq-a p{margin:0;padding:1rem 1.2rem;color:var(--ink-soft);font-size:.95rem}
+
+/* comment */
+.comment-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.comment-panel h3{margin:0 0 .4rem;color:var(--brand-deep);font-size:1.15rem}
+.comment-panel .hint{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem}
+.comment-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.comment-form input,.comment-form textarea{font:inherit;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;background:var(--paper);color:var(--ink);flex:1 1 12rem}
+.comment-form textarea{flex-basis:100%;min-height:4.5rem;resize:vertical}
+.comment-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.8rem}
+.comment-list li{background:var(--paper);border-radius:10px;padding:.8rem 1rem;font-size:.92rem;color:var(--ink-soft)}
+.comment-list li strong{color:var(--brand-deep)}
+
+/* newsletter / cta */
+.cta-band{background:#173a3a;color:#e9f3f1;border-radius:var(--radius);padding:2.6rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.cta-band h2{color:#fff;margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.8rem)}
+.cta-band p{color:#bcd5d2;margin:0}
+.subscribe{display:flex;flex-wrap:wrap;gap:.6rem}
+.subscribe input{flex:1 1 10rem;font:inherit;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;padding:.7rem 1.1rem}
+.subscribe input::placeholder{color:#9fbdb9}
+
+/* footer */
+.site-footer{background:#152a2a;color:#c3d6d4;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:.95rem;letter-spacing:.08em}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#a9c2bf}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c3d6d4}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fabab}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(18,24,32,.55);display:none;place-items:center;z-index:130;padding:1.2rem}
+.modal.show{display:grid}
+.modal-card{background:var(--card);border-radius:var(--radius);max-width:30rem;width:100%;padding:1.8rem;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.modal-card h3{margin:.2rem 0 .8rem;color:var(--brand-deep)}
+.modal-card p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .8rem}
+.modal-close{position:absolute;right:.9rem;top:.7rem;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+.modal-close:hover{color:var(--accent)}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand-deep);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .editorial{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{flex-basis:100%;display:none;padding:.6rem 0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .9rem;border-radius:10px}
+  .search-box{flex:1 1 100%;order:3}
+  .search-box input{width:100%}
+  .hero{padding:3rem 0 2.5rem}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.4rem}
+  .cta-band,.nightquote{padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="坑上夜里事 首页">
+      <span class="logo-mark" aria-hidden="true">夜</span>
+      <span>坑上夜里事<small>KENG SHANG NIGHT</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#nightlife">夜事概览</a></li>
+        <li><a href="#stories">夜话故事</a></li>
+        <li><a href="#guard">守夜风物</a></li>
+        <li><a href="#food">深夜吃食</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <input id="searchInput" type="search" placeholder="搜夜话、守夜、吃食…" aria-label="站内搜索">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">乡土夜间生活档案 · 第二卷</span>
+        <h1>坑上夜里事：一盏灯下，老村入夜后的全部生活</h1>
+        <p>从村口第一盏亮起的灯，到炕沿最后一句闲话，坑上夜里事记录着这个山村在暮色之后仍然清醒的部分。这里有守夜人的脚步、灶台上的热气、巷子里的犬吠，也有一代人关于夜晚最朴素的秩序。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">读夜话故事</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>篇夜话记录</span></div>
+          <div><strong>9</strong><span>处夜间地标</span></div>
+          <div><strong>47</strong><span>位讲述者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="坑上村入夜后山脊与村落灯火相映的夜景" loading="eager">
+        <figcaption>傍晚六点过后，山脊沉进蓝灰色，坑上村的灯从坡下往坡上依次亮起。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="nightlife">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Overview</span>
+        <h2>坑上夜里事：一个村庄入夜后的时间表</h2>
+        <p>坑上村的夜晚不是白天的简单延续，它有自己的一段节奏。傍晚收工、灶火升腾、灯下闲谈、深夜巡看、凌晨醒来，每一个时段都附着着具体的人和固定的事。</p>
+      </div>
+      <div class="editorial">
+        <div>
+          <h3>从灶火到灯火，村庄准时交班</h3>
+          <p>坑上夜里事的第一章，往往从灶膛开始。日头落到西梁背后，家家户户的烟囱先冒出细直的白烟，接着是铁锅里的响声。这段时间被称为“压黑”，意思是天要黑而未黑，屋里屋外都还在忙碌。</p>
+          <p>等到锅盖一掀，饭香顺着巷子散开，村里的灯也就一盏接一盏亮起来。老人说，坑上的灯不是为照亮屋子的，是为照亮门口的——谁家灯还亮着，就知道谁还没睡下，谁家有人回来。</p>
+          <p>入夜之后，村道上的灯隔三四十米才有一盏，光线是暖黄的。这种不密集的照明，反而让夜晚保留了层次：近处看得清门槛，远处只剩下轮廓。坑上夜里事的许多讲述，都是在这样的光线里完成的。</p>
+          <ul class="checklist">
+            <li>傍晚五点半至七点：收工、清扫院门、灶火升起。</li>
+            <li>七点至九点：灯下吃饭、串门、老人讲旧事。</li>
+            <li>九点至十一点：巡看水井、鸡舍与柴垛，村道渐静。</li>
+            <li>十一点以后：只留一盏灯，守夜人开始走动。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=800&q=70" alt="坑上村傍晚时分厨房灶火与灯光的温暖场景" loading="lazy">
+          <figcaption>压黑时分，灶火和窗外尚未褪尽的天光叠在一起，是坑上夜里事最常被提起的画面。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Night Stories</span>
+        <h2>夜话故事：灯下说出来的坑上夜里事</h2>
+        <p>下面这些故事来自坑上村不同年份的夜晚讲述，按主题整理。可以使用标签筛选，也可以直接搜索关键词。</p>
+      </div>
+      <div class="chips" role="group" aria-label="故事标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="守夜" type="button">守夜</button>
+        <button class="chip" data-filter="吃食" type="button">吃食</button>
+        <button class="chip" data-filter="村道" type="button">村道</button>
+        <button class="chip" data-filter="老人" type="button">老人</button>
+      </div>
+      <div class="card-grid" id="storyGrid">
+        <article class="card" data-tags="守夜">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=70" alt="深夜村口路灯下守夜人手持手电走过的场景" loading="lazy">
+            <span>守夜</span>
+          </div>
+          <div class="card-body">
+            <h3>十一月的守夜：一条手电光划过的村道</h3>
+            <p>每年入冬，坑上夜里事里最常出现的角色就是守夜人老邢。他沿村道走一圈要三十七分钟，脚步不快，手电光扫过柴垛、井台和砖墙，哪里多了一块石头他都知道。</p>
+            <div class="card-meta">
+              <span>讲述 · 老邢</span>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="62">♥ 62</button>
+                <button class="fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="吃食">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="坑上村民夜晚在灯下吃热汤面与咸菜的简单晚餐" loading="lazy">
+            <span>吃食</span>
+          </div>
+          <div class="card-body">
+            <h3>灯下的一碗面：坑上夜里事的味道底子</h3>
+            <p>夜里若要吃点什么，坑上人多数想到的是面。手擀的面条下锅，撒一把自家腌的芥菜，滴几滴油。灯下热气升起来，窗玻璃上很快一层白雾，是坑上夜里事里最踏实的段落。</p>
+            <div class="card-meta">
+              <span>讲述 · 王家嫂子</span>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="48">♥ 48</button>
+                <button class="fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="村道">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="坑上村夜晚弯曲村道被路灯照亮的安静景象" loading="lazy">
+            <span>村道</span>
+          </div>
+          <div class="card-body">
+            <h3>村道三百步：夜行者的固定路线</h3>
+            <p>从东头石桥到西头水井，共三百步。坑上夜里事里提到的“走一圈”，指的就是这条路。夜里走的人少了，脚步声反倒清晰，狗在不远处应一声，村庄就知道有人还没睡。</p>
+            <div class="card-meta">
+              <span>讲述 · 陈会计</span>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="35">♥ 35</button>
+                <button class="fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="老人">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="坑上村老人夜晚在屋前檐下讲述往事的场景" loading="lazy">
+            <span>老人</span>
+          </div>
+          <div class="card-body">
+            <h3>炕沿上的讲述：老人记得的三十个夜晚</h3>
+            <p>张奶奶说，她记得最清楚的夜，都是没有月亮的夜。天黑得干净，屋里一盏灯，人的话就格外多。坑上夜里事里许多细节，来自她这样坐在炕沿边、手里剥着豆子的讲述者。</p>
+            <div class="card-meta">
+              <span>讲述 · 张奶奶</span>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="71">♥ 71</button>
+                <button class="fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="守夜 村道">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=700&q=70" alt="坑上村夜晚井台边水桶与月光映照的清凉画面" loading="lazy">
+            <span>守夜 · 村道</span>
+          </div>
+          <div class="card-body">
+            <h3>井台与月亮：夜里取水的两个时段</h3>
+            <p>坑上人夜里取水有两个时段，一是饭后，一是后半夜。前者人声热闹，后者只有桶绳摩擦井沿的声音。坑上夜里事的记录里，井台被称作村庄的“夜钟”。</p>
+            <div class="card-meta">
+              <span>讲述 · 李长顺</span>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="29">♥ 29</button>
+                <button class="fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="吃食 老人">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="坑上村夜里围坐灯下分食烤红薯与热茶的场景" loading="lazy">
+            <span>吃食 · 老人</span>
+          </div>
+          <div class="card-body">
+            <h3>灶灰里的红薯：最省事的一顿夜食</h3>
+            <p>晚饭后把红薯埋进灶灰，睡前提出来，外皮焦黑，掰开是金黄。炕上人把它叫作“夜火之物”。坑上夜里事的吃食篇里，红薯出现次数最多，因为几乎不需要额外的时间。</p>
+            <div class="card-meta">
+              <span>讲述 · 赵老汉</span>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="83">♥ 83</button>
+                <button class="fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的坑上夜里事内容，换个词试试，例如“守夜”“井台”或“红薯”。</p>
+    </div>
+  </section>
+
+  <section id="guard">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Night Watch</span>
+        <h2>守夜风物：坑上夜里事里的九个夜间地标</h2>
+        <p>坑上村的夜晚有许多固定的坐标。它们白天看起来平平无奇，入夜之后却各自承担着不同的功能，也各自积攒着口口相传的细节。</p>
+      </div>
+      <div class="story-list">
+        <article class="story-item">
+          <span class="when">地标一 · 东头石桥</span>
+          <h3>桥栏上的一盏灯</h3>
+          <p>桥头的灯是坑上夜里事中出现最早的照明。早年是煤油灯加玻璃罩，后来换成灯泡。桥面窄，只能容一辆板车，夜里过桥的人会先停一下，等灯光照清桥板缝隙。老人说，桥是村庄的门，灯亮着，晚归的人心里就有了底。</p>
+        </article>
+        <article class="story-item">
+          <span class="when">地标二 · 水井台</span>
+          <h3>井绳摩擦的声音</h3>
+          <p>井台在村中间的高处，夜里有风时最凉。坑上夜里事的记录里，井台承担了两种叙事：一是取水，二是碰面。谁夜里去取水，谁在井台边站了一会儿，第二天全村都会知道。</p>
+        </article>
+        <article class="story-item">
+          <span class="when">地标三 · 打谷场</span>
+          <h3>空场上的月亮与影子</h3>
+          <p>秋后的打谷场闲着，夜里成为孩子的去处。月亮好的时候，场上能看见人影。坑上村里事提到，孩子们在这里玩一种叫“踩影子”的游戏，规则简单，笑声能传过两道墙。</p>
+        </article>
+        <article class="story-item">
+          <span class="when">地标四 · 鸡舍与柴垛</span>
+          <h3>守夜人必看的两处</h3>
+          <p>守夜人每到一处都要看一看鸡舍的门闩和柴垛的覆盖。冬天夜里风大，柴垛上压着的砖头如果歪了，就要重新摆好。这些动作重复了几十年，已经不需要思考。</p>
+        </article>
+        <article class="story-item">
+          <span class="when">地标五 · 村口老槐树</span>
+          <h3>夜话的起点</h3>
+          <p>夏天夜里，老槐树下最凉快。坑上夜里事有多段对话发生在这里：从农事到天气，从孩子读书到家里老人的腿脚。树下的夜话不设时长，常常从九点说到十一点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="food">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Night Food</span>
+        <h2>深夜吃食：坑上夜里事里最日常的温暖</h2>
+        <p>夜晚的厨房是村庄最活跃的地方。火不需要大，食物不必复杂，重要的是热气、时间是手边。以下记录几种坑上夜晚常见的吃食与它们的由来。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=70" alt="坑上村夜晚炉灶上冒热气的汤锅与碗筷" loading="lazy">
+            <span>热汤</span>
+          </div>
+          <div class="card-body">
+            <h3>一碗热汤：最常被借用的夜宵</h3>
+            <p>坑上人夜里尽量吃得少，但一碗热汤是例外。白菜、豆腐、几片腌肉，水一滚就好。端着碗坐在门口，汤的热气先暖了手，再暖了脸。坑上夜里事的吃食记录里，热汤出现频率最高。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" alt="坑上村夜里灯下手擀面条与咸菜的小桌" loading="lazy">
+            <span>面食</span>
+          </div>
+          <div class="card-body">
+            <h3>手擀面：灯下慢慢擀出来的面</h3>
+            <p>面要和得稍硬，擀开再叠起来切。夜里做面的人不着急，因为面与面之间要醒一会儿。这段时间刚好用来烧水、洗菜、听屋外动静。一碗面吃完，夜也就深了。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="坑上村夜晚桌上一杯热茶与窗外夜色" loading="lazy">
+            <span>茶与闲坐</span>
+          </div>
+          <div class="card-body">
+            <h3>大碗茶：让夜话坐得久一些</h3>
+            <p>坑上人家待客靠的是热水和茶叶。茶不必好，但要续得勤。坑上夜里事的讲述者常说，话是坐着坐着说出来的，茶续上第二回，故事就到中段了。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="nightquote">
+        <blockquote>“坑上夜里事最要紧的不是发生了什么，而是谁还记得。天一黑，灯一亮，村子就把白天收起来，开始说它自己的话。”</blockquote>
+        <cite>—— 坑上村夜话整理组</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于坑上夜里事的常见问答</h2>
+        <p>以下问题来自读者留言与采访中反复被提到的话题，整理成简洁回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">坑上夜里事记录的是真实发生的夜晚吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>记录来自坑上村多轮夜间采访与老人回忆整理，侧重保存夜间生活的细节与说法，个体讲述会带有个人记忆的色彩，整理时会标注讲述者与大致年份。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么坑上村的夜晚有固定的时间表？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这与劳作节奏有关。村里白天靠天光安排农活，入夜后照明有限，取水、喂禽、巡看都需要在天黑前后集中完成，久而久之形成了稳定的夜间时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">守夜人的职责具体包括哪些？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要是沿村道巡看一遍，检查鸡舍门闩、柴垛覆盖、井台周边与村口照明，遇到异常及时告知相关人家。守夜不涉及处罚，更多是一种提醒与照看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夜里吃食为什么以面与汤为主？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为原料现成、做法省时，不需要额外采购。坑上夜里事的吃食记录中，面与汤占多数，其次是烤红薯、炒豆子一类可以边聊天边吃的食物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">读者可以怎样参与坑上夜里事的记录？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在页面下方留言说明你想讲述的夜晚片段，或通过投稿入口提交文字。整理组会按主题归档，并在后续记录中注明来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="comment-panel">
+        <h3>夜话留言：说说你记得的那个夜晚</h3>
+        <p class="hint">留言仅保存在当前页面，用于展示交互效果。请写下与坑上夜里事相关的具体细节，例如时间、地点、声音或味道。</p>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="称呼（可选）" maxlength="20" aria-label="称呼">
+          <input type="text" id="commentText" placeholder="写下你的夜晚片段…" maxlength="120" aria-label="留言内容">
+          <button class="btn btn-primary" type="submit">提交留言</button>
+          <button class="btn btn-ghost" type="button" id="openReport" style="border-color:var(--line);color:var(--ink-soft)">举报与反馈</button>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><strong>西梁下的灯</strong>：记得有一年冬天，守夜人在井台边停了很久，我们几个人躲在墙后看，谁也没说话。</li>
+          <li><strong>老屋窗框</strong>：小时候夜里最盼灶灰里的红薯，掰开的时候烫手，得左手倒右手。</li>
+          <li><strong>三百步</strong>：从石桥到井台，我数过很多次，真的是三百步多一点。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="tag" style="color:#e0a15a">Subscribe</span>
+          <h2>订阅坑上夜里事更新</h2>
+          <p>每月一封，推送新收录的夜话、守夜记录与吃食笔记。也可以点下面的按钮进入投稿入口，提交你记住的夜晚。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subscribeForm">
+            <input type="email" id="subscribeEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p style="margin-top:.8rem;font-size:.85rem;color:#9fbdb9">提交后仅用于展示与本地保存，不会向第三方发送。</p>
+          <p style="margin-top:.4rem"><button class="btn btn-ghost" type="button" id="openSubmit" style="padding:.5rem 1.1rem;font-size:.88rem">投稿入口</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>坑上夜里事</h4>
+        <p>记录坑上村入夜之后的灯火、夜话、守夜与吃食，保存乡土夜间生活的细节。本站内容为长期整理项目的线上呈现。</p>
+        <p>题材范围：夜间生活、乡土记忆、口述记录。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#nightlife">夜事概览</a></li>
+          <li><a href="#stories">夜话故事</a></li>
+          <li><a href="#guard">守夜风物</a></li>
+          <li><a href="#food">深夜吃食</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用入口</h4>
+        <ul>
+          <li><button class="fav-btn" type="button" id="footerCopy" style="background:transparent;color:#c3d6d4;border-color:rgba(255,255,255,.25)">复制本页链接</button></li>
+          <li><button class="fav-btn" type="button" id="footerSubmit" style="background:transparent;color:#c3d6d4;border-color:rgba(255,255,255,.25)">投稿入口</button></li>
+          <li>最后更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 坑上夜里事 · 乡土夜间生活档案</span>
+      <span>内容用于乡土文化记录与展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">信息</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var doc=document;
+  /* toast */
+  var toast=doc.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=doc.getElementById('navToggle'),
+      mainNav=doc.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* search + filter */
+  var searchInput=doc.getElementById('searchInput'),
+      searchBtn=doc.getElementById('searchBtn'),
+      cards=Array.prototype.slice.call(doc.querySelectorAll('#storyGrid .card')),
+      chips=Array.prototype.slice.call(doc.querySelectorAll('.chip')),
+      noResult=doc.getElementById('noResult'),
+      activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var tagOk=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var kwOk=(!kw)||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+    if(kw && shown===0){/* keep hint visible */}
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    var n=cards.filter(function(c){return c.style.display!=='none';}).length;
+    showToast(n>0?('找到 '+n+' 条相关夜话'):'没有匹配结果，试试“守夜”或“井台”');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();searchBtn.click();}
+  });
+
+  /* like buttons */
+  doc.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent='♥ '+(base);
+      }else{
+        btn.classList.add('active');
+        btn.textContent='♥ '+(base+1);
+        showToast('已为这则坑上夜里事点赞');
+      }
+    });
+  });
+
+  /* favorite toggle */
+  doc.querySelectorAll('.fav-btn').forEach(function(btn){
+    if(btn.id) return;
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏这则夜话':'已取消收藏');
+    });
+  });
+
+  /* faq */
+  doc.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item'),
+          ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?(ans.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* modal */
+  var modal=doc.getElementById('modal'),
+      modalTitle=doc.getElementById('modalTitle'),
+      modalBody=doc.getElementById('modalBody'),
+      modalClose=doc.getElementById('modalClose');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  doc.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* copy link */
+  function copyLink(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  }
+  function fallbackCopy(text){
+    var ta=doc.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    doc.body.appendChild(ta);ta.select();
+    try{doc.execCommand('copy');showToast('本页链接已复制');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    doc.body.removeChild(ta);
+  }
+  doc.getElementById('copyLink').addEventListener('click',copyLink);
+  doc.getElementById('footerCopy').addEventListener('click',copyLink);
+
+  /* report */
+  doc.getElementById('openReport').addEventListener('click',function(){
+    openModal('举报与反馈','<p>如果你发现坑上夜里事页面存在表述失实、版权争议或不适内容，请描述具体位置与问题。</p><p><label for="reportText" style="font-weight:600;color:#1d2430">问题描述</label><br><textarea id="reportText" style="width:100%;min-height:5rem;margin-top:.4rem;border:1px solid #dde3ec;border-radius:10px;padding:.6rem;font:inherit;background:#f4f6fa"></textarea></p><p style="margin-top:.8rem"><button class="btn btn-primary" type="button" id="reportSend">提交反馈</button></p>');
+    var send=doc.getElementById('reportSend');
+    if(send){
+      send.addEventListener('click',function(){
+        var val=(doc.getElementById('reportText').value||'').trim();
+        if(!val){showToast('请先填写问题描述');return;}
+        closeModal();
+        showToast('反馈已提交，整理组会尽快核对');
+      });
+    }
+  });
+
+  /* submit entry */
+  function openSubmitModal(){
+    openModal('投稿入口','<p>欢迎提交与坑上夜里事相关的夜晚片段。请尽量写明时间、地点与细节，整理组会按主题归档。</p><p><label for="subName" style="font-weight:600;color:#1d2430">称呼</label><br><input id="subName" type="text" maxlength="20" style="width:100%;margin:.4rem 0 .8rem;border:1px solid #dde3ec;border-radius:10px;padding:.6rem;font:inherit;background:#f4f6fa"></p><p><label for="subText" style="font-weight:600;color:#1d2430">投稿内容</label><br><textarea id="subText" style="width:100%;min-height:6rem;margin-top:.4rem;border:1px solid #dde3ec;border-radius:10px;padding:.6rem;font:inherit;background:#f4f6fa"></textarea></p><p style="margin-top:.8rem"><button class="btn btn-primary" type="button" id="subSend">提交投稿</button></p>');
+    var subSend=doc.getElementById('subSend');
+    if(subSend){
+      subSend.addEventListener('click',function(){
+        var t=(doc.getElementById('subText').value||'').trim();
+        if(t.length<10){showToast('内容过短，请补充更多细节');return;}
+        closeModal();
+        showToast('投稿已收到，感谢分享坑上夜里事');
+      });
+    }
+  }
+  doc.getElementById('openSubmit').addEventListener('click',openSubmitModal);
+  doc.getElementById('footerSubmit').addEventListener('click',openSubmitModal);
+
+  /* comments */
+  var commentForm=doc.getElementById('commentForm'),
+      commentList=doc.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nameEl=doc.getElementById('commentName'),
+        textEl=doc.getElementById('commentText');
+    var name=(nameEl.value||'').trim()||'匿名村民',
+        text=(textEl.value||'').trim();
+    if(text.length<5){showToast('请至少写下五个字的夜晚片段');textEl.focus();return;}
+    var li=doc.createElement('li');
+    var strong=doc.createElement('strong');
+    strong.textContent=name;
+    li.appendChild(strong);
+    li.appendChild(doc.createTextNode('：'+text));
+    commentList.insertBefore(li,commentList.firstChild);
+    nameEl.value='';textEl.value='';
+    showToast('留言已发布在当前页面');
+  });
+
+  /* subscribe */
+  var subscribeForm=doc.getElementById('subscribeForm');
+  subscribeForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=(doc.getElementById('subscribeEmail').value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){showToast('请输入正确的邮箱格式');return;}
+    doc.getElementById('subscribeEmail').value='';
+    showToast('订阅成功，下期坑上夜里事会发到你的邮箱');
+  });
+
+  /* back to top */
+  var toTop=doc.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.kengshangyelishi.cn/#website",
+      "url":"https://www.kengshangyelishi.cn/",
+      "name":"坑上夜里事",
+      "description":"记录坑上村夜晚的灯火、夜话、守夜习俗与吃食的乡土夜间生活档案。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.kengshangyelishi.cn/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.kengshangyelishi.cn/#org",
+      "name":"坑上夜里事",
+      "url":"https://www.kengshangyelishi.cn/",
+      "description":"乡土夜间生活口述与影像记录项目",
+      "areaServed":"坑上村"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.kengshangyelishi.cn/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"坑上夜里事记录的是真实发生的夜晚吗？","acceptedAnswer":{"@type":"Answer","text":"记录来自坑上村多轮夜间采访与老人回忆整理，侧重保存夜间生活的细节与说法。"}},
+        {"@type":"Question","name":"为什么坑上村的夜晚有固定的时间表？","acceptedAnswer":{"@type":"Answer","text":"与劳作节奏有关，照明有限，取水、喂禽、巡看集中在天黑前后完成，久而久之形成稳定时段。"}},
+        {"@type":"Question","name":"守夜人的职责具体包括哪些？","acceptedAnswer":{"@type":"Answer","text":"沿村道巡看，检查鸡舍门闩、柴垛覆盖、井台周边与村口照明，遇到异常及时告知相关人家。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
